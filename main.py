@@ -6,7 +6,7 @@ OUTPUT_PATH = Path("/output/entry.txt")
 def build_entry():
     opening = "My codebase feels like a house where every light switch is labelled in pencil:"
     detail_flags = " twelve feature flags default to true,"
-    detail_dates = " three date parsers disagree,"
+    detail_dates = " three date parsers disagree with each other,"
     punch = " and the README apologises for the other README."
     return opening + detail_flags + detail_dates + punch
 
