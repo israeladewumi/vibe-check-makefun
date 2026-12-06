@@ -6,9 +6,10 @@ OUTPUT_PATH = Path("/output/entry.txt")
 def build_entry():
     opening = "My codebase feels like a house where every light switch is labelled in pencil:"
     detail_flags = " twelve feature flags default to true,"
-    detail_dates = " three date parsers disagree with each other,"
+    detail_dates = " three date parsers disagree,"
     punch = " and the README apologises for the other README."
-    return opening + detail_flags + detail_dates + punch
+    parts = [opening, detail_flags, detail_dates, punch]
+    return "".join(parts)
 
 
 def main():
